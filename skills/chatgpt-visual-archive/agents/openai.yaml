@@ -1,0 +1,4 @@
+interface:
+  display_name: "ChatGPT 图文归档"
+  short_description: "将 ChatGPT 对话收录到 Markdown，保留原图、图解布局和可检索原文"
+  default_prompt: "用 $chatgpt-visual-archive 将这段 ChatGPT 对话保存为 Obsidian 笔记，保留图解与原文。"
