@@ -92,7 +92,7 @@ python -X utf8 -m unittest discover -s tests -v
 - **[PerrinYong/jops-for-jenkins](https://github.com/PerrinYong/jops-for-jenkins)**: Agent-first Jenkins CI/CD Skill, Plugin, and zero-dependency Go CLI (`jops`), featured on [`jenkins.io/blog`](https://www.jenkins.io/blog/2026/12/23/why-ai-agents-still-need-jenkins/).
 - **[PerrinYong/profile-craft](https://github.com/PerrinYong/profile-craft)**: Evidence-led GitHub Profile README Skill and Playwright 4-condition visual auditor.
 - **[CrewBeeLab/CrewBee](https://github.com/CrewBeeLab/CrewBee)**: Reusable multi-agent Team definition and isolated review system.
-- **Author's Knowledge Network & Essays**: [Perrin Yong (`pystone.net`)](https://www.pystone.net/en/).
+- **Author's Knowledge Network & Essays**: [Perrin Yong (`perrinyong.com`)](https://perrinyong.com/en/).
 
 If ChatGPT Visual Archive saves you from losing diagrams in your notes, please consider giving it a ⭐ **[Star on GitHub](https://github.com/PerrinYong/chatgpt-visual-archive)** to help other Obsidian and coding-agent users find it.
 
