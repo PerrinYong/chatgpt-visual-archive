@@ -44,6 +44,7 @@ python -X utf8 -m unittest discover -s tests -v
 - **[PerrinYong/jops-for-jenkins](https://github.com/PerrinYong/jops-for-jenkins)**：面向 AI Agent 的 Jenkins CI/CD 工程 Skill 与零依赖 Go CLI `jops`（[设计文章刊载于 `jenkins.io/blog` 官方博客](https://www.jenkins.io/blog/2026/12/23/why-ai-agents-still-need-jenkins/)）。
 - **[PerrinYong/profile-craft](https://github.com/PerrinYong/profile-craft)**：证据驱动的 GitHub Profile README 设计 Skill 与 Playwright 四态渲染审计工具。
 - **[CrewBeeLab/CrewBee](https://github.com/CrewBeeLab/CrewBee)**：可复用的多 Agent Team 定义与独立审查系统。
+- **[PerrinYong/awesome-cli-for-agents](https://github.com/PerrinYong/awesome-cli-for-agents)**：精选 87 个面向 AI Coding Agent 的低 Token 命令行工具、无头微引擎与输出压缩器（附[在线可筛选目录](https://perrinyong.github.io/awesome-cli-for-agents/)）。
 - 如果本工具帮你保留了高质量的对话图解笔记，欢迎点个右上角 ⭐ **[GitHub Star](https://github.com/PerrinYong/chatgpt-visual-archive)** 支持更多笔记与 Agent 用户发现它。
 
 ## 开源协议
